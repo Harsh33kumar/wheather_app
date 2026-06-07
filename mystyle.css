@@ -1,0 +1,78 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #030303;
+    font-family: Arial, sans-serif;
+    background-image: url("https://images.unsplash.com/photo-1506744038136-46273834b3fb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8cGF0dGVybmVkJTIwY2hpbGRyZW58ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&w=500&q=60");
+    background-size: cover;
+}
+
+.white{
+    color: white;
+}
+.center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+nav{
+    color: white;
+    background-color: rgb(11, 57, 31);
+    height: 50px;
+}
+
+nav ul{
+    display: flex;
+    align-items: center;
+    justify-content:space-around;
+    list-style: none;
+    height: 100%;
+    border: 1px solid white;
+    border-radius: 5px;
+}
+
+nav ul li{
+    padding: 6px 20px;
+    border: 1px solid white;
+    border-radius: 5px;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: white;
+}
+nav ul li:hover{
+    background-color: rgb(81, 138, 189);
+
+}
+/* main section */
+
+.heading{
+    color: rgb(234, 135, 135);
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    color: white;
+    margin: 5px;
+}
+
+.search_input{
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button {
+    padding: 8px 16px;
+    cursor: pointer;
+}
